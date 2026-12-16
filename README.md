@@ -74,7 +74,19 @@ Test Result: 7 unit tests passed.
 
 📸 Screenshots
 
-Add your actual game screenshots here.
+## 📸 Screenshots
+
+### Game Interface
+![Game Interface](screenshots/game_interface.png)
+
+### Winning Result
+![Winning Result](screenshots/winning_result.png)
+
+### Scoreboard
+![Scoreboard](screenshots/scoreboard.png)
+
+### Unit Testing
+![Unit Testing](screenshots/unit_testing.png)
 
 👨‍💻 Project Details
 
