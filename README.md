@@ -75,16 +75,16 @@ Test Result: 7 unit tests passed.
 📸 Screenshots
 
 ### Game Interface
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/game_interface.png](screenshots/game_interface.png)
+![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/game_interface.png]
 
 ### Winning Result
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/winning_result.png](screenshots/winning_result.png)
+![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/winning_result.png]
 
 ### Scoreboard
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/scoreboard.png](screenshots/scoreboard.png)
+![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/scoreboard.png]
 
 ### Unit Testing
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/unit_testing.png](screenshots/unit_testing.png)
+![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/unit_testing.png]
 
 👨‍💻 Project Details
 
