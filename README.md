@@ -46,7 +46,7 @@ AI-Rock-Paper-Scissors/
 1. Install Python.
 2. Clone this repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/finolasbebi/AI-Rock-Paper-Scissors
 
 3. Open the project folder.
 4. Install Pygame:
@@ -75,16 +75,16 @@ Test Result: 7 unit tests passed.
 📸 Screenshots
 
 ### Game Interface
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/game_interface.png]
+https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/game_interface.png
 
 ### Winning Result
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/winning_result.png]
+https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/winning_result.png
 
 ### Scoreboard
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/scoreboard.png]
+https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/scoreboard.png
 
 ### Unit Testing
-![https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/unit_testing.png]
+https://github.com/finolasbebi/AI-Rock-Paper-Scissors/blob/main/unit_testing.png
 
 👨‍💻 Project Details
 
@@ -94,7 +94,7 @@ Domain: Artificial Intelligence and Data Science
 
 Programming Language: Python
 
-Developer: Your Name
+Developer: Finola S Bebi 
 
 College: Apollo Engineering College
 
